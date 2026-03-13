@@ -3,7 +3,7 @@
 
 int main()
 {
-    double k = 42.0;
+    double k = 43.0;
     Vec3 u = {1.0, 1.0, 1.0};
     Vec3 v = {2.0, 4.0, 8.0};
     Vec3 sum = Vec3Add(&u, &v);
