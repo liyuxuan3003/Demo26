@@ -9,6 +9,6 @@ int main()
     Vec3 sum = Vec3Add(&u, &v);
     Vec3 mul = Vec3Mul(k, &sum);
     printf("Result = (%lf, %lf, %lf)\n", mul.x, mul.y, mul.z);
-    printf("Hello World!\n");
+    printf("Hi!\n");
     return 0;
 }
